@@ -39,26 +39,28 @@ HBB 유전자의 전체 단일 염기 치환에 따른 아미노산 서열 및 �
 
 ### 전체 변이 유형
 
-| 변이 유형     | 개수 |
-| Missense      | 957 |
-| Synonymous    | 323 |
-| Nonsense      | 34  |
-| Start-loss    | 9   |
-| Stop-loss     | 7   |
-| Stop-retained | 2   |
-|     합계      | 1,332 |
+| 변이 유형 | 개수 |
+|---|---:|
+| Missense | 957 |
+| Synonymous | 323 |
+| Nonsense | 34 |
+| Start-loss | 9 |
+| Stop-loss | 7 |
+| Stop-retained | 2 |
+| 합계 | 1,332 |
 
 ### ClinVar 비교 결과
 
 전체 시뮬레이션 변이 1,332개 중 642개(48.20%)가 수집한 ClinVar 데이터와 연결되었다.
 
 | 임상적 분류 그룹 | 개수 |
-| Pathogenic      | 118 |
-| Benign          | 120 |
-| VUS             | 156 |
-| Conflicting     | 61  |
-| Other           | 187 |
-|       합계      | 642 |
+|---|---:|
+| Pathogenic | 118 |
+| Benign | 120 |
+| VUS | 156 |
+| Conflicting | 61 |
+| Other | 187 |
+| 합계 | 642 |
 
 Pathogenic과 Benign 그룹에는 각각 병원성 가능성 및 양성 가능성으로 분류된 변이가 포함된다.
 
