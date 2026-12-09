@@ -1,0 +1,16 @@
+﻿clinical_group,property,count,mean_absolute_difference,median_absolute_difference
+Pathogenic,length_difference,82,0,0.0
+Pathogenic,molecular_weight_difference,82,27.944948780487806,26.0339
+Pathogenic,isoelectric_point_difference,82,0.14573170731707316,0.02195
+Pathogenic,hydrophobicity_difference,82,0.018808536585365854,0.0153
+Pathogenic,charge_difference,82,0.4018731707317073,0.04855
+Benign,length_difference,20,0,0.0
+Benign,molecular_weight_difference,20,28.34013,20.02365
+Benign,isoelectric_point_difference,20,0.185195,0.15365
+Benign,hydrophobicity_difference,20,0.01516,0.01395
+Benign,charge_difference,20,0.521615,0.5427
+VUS,length_difference,144,0,0.0
+VUS,molecular_weight_difference,144,28.255175694444446,22.5443
+VUS,isoelectric_point_difference,144,0.14160625,0.0
+VUS,hydrophobicity_difference,144,0.016965972222222223,0.01595
+VUS,charge_difference,144,0.40114513888888886,0.0

@@ -1,0 +1,53 @@
+
+HBB Extended Mutation Analysis
+Final Verification Report
+
+===== Reference Sequence =====
+Reference accession: NM_000518.5
+Genomic accession: NC_000011.10
+CDS length: 444
+Protein length: 147
+Genomic sequence length: 1424
+Reconstructed CDS match: True
+
+===== Simulation Results =====
+Total mutations: 1332
+Unique mutations: 1332
+Mutation types: {'Start-loss': 9, 'Missense': 957, 'Synonymous': 323, 'Nonsense': 34, 'Stop-loss': 7, 'Stop-retained': 2}
+
+===== ClinVar Results =====
+Total ClinVar records: 1565
+Matched variants: 642
+Excluded records: 923
+Matching rate: 48.20%
+Coordinate mismatches: 0
+Clinical groups: {'Pathogenic': 118, 'Other': 187, 'Benign': 120, 'VUS': 156, 'Conflicting': 61}
+
+===== Statistical Analysis =====
+Method: Mann-Whitney U test
+Correction: Bonferroni
+Significance level: 0.05
+
+molecular_weight_difference: adjusted p=1.000000, Not significant
+isoelectric_point_difference: adjusted p=0.178839, Not significant
+hydrophobicity_difference: adjusted p=1.000000, Not significant
+charge_difference: adjusted p=0.423031, Not significant
+
+===== Verification =====
+Final tests: 11/11 PASS
+Required files: 15/15 confirmed
+
+===== Environment =====
+Python: 3.13.0
+Biopython: 1.88
+NumPy: 2.5.4
+SciPy: 1.18.1
+Matplotlib: 3.11.2
+OS: Windows-11-10.0.26300-SP0
+
+===== Limitations =====
+Protein properties were calculated from predicted sequences.
+Clinical classifications were obtained from ClinVar.
+Unmatched variants are not necessarily absent in nature.
+Global protein properties alone cannot establish pathogenicity.
+The statistical analysis is exploratory.

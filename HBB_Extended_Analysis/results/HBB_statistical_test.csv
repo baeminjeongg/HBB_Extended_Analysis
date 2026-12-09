@@ -1,0 +1,5 @@
+﻿property,pathogenic_count,benign_count,U_statistic,p_value,adjusted_p_value,result
+molecular_weight_difference,82,20,902.5,0.489179800956838,1.0,Not significant
+isoelectric_point_difference,82,20,588.0,0.04470984621917451,0.17883938487669804,Not significant
+hydrophobicity_difference,82,20,908.0,0.45992146337300166,1.0,Not significant
+charge_difference,82,20,633.0,0.1057576596382057,0.4230306385528228,Not significant
